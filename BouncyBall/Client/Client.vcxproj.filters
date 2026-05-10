@@ -1,0 +1,884 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{13d01cb1-ce5c-4481-9019-ee78d01c7af2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Default">
+      <UniqueIdentifier>{3fb7b55d-cc01-4c9c-bdef-287b1510963d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Default\리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Engine\03.Manager">
+      <UniqueIdentifier>{8985da14-76f6-40a4-9ab1-e246474c236d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\02.Core%28중심,엔진같은것%29">
+      <UniqueIdentifier>{fdb7e547-d498-4071-a146-ae1ca5855ab3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\TimeMgr%28시간동기메니저%29">
+      <UniqueIdentifier>{b90bec0c-6c5f-4768-96ec-e1d4b1ccc8a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29">
+      <UniqueIdentifier>{bcbf6bdc-b35e-4a67-99d4-0027e6fa120c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\06. Resource">
+      <UniqueIdentifier>{915e6306-5549-4f97-85a5-bb6cf1ccf852}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\06. Resource\Texture">
+      <UniqueIdentifier>{015d748b-36a7-4d29-bc43-2842d6709caa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\06. Resource\Sound">
+      <UniqueIdentifier>{7010df66-c071-4785-ac2d-c5c7e286465e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\PathMgr%28경로메니저%29">
+      <UniqueIdentifier>{8df5ed3b-9e88-415c-8537-95c24008537f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\KeyMgr%28키입력담당니저%29">
+      <UniqueIdentifier>{152805a0-7a05-4f75-8377-5f2b4f0321c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\ResMgr%28플레이어텍스처관리니저%29">
+      <UniqueIdentifier>{94b84cf5-cff6-44c3-a486-d15eef9243bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\07 .Component">
+      <UniqueIdentifier>{02df7a5a-47ce-4261-adbd-2b75c7565d12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\CollisionMgr">
+      <UniqueIdentifier>{36980fcd-2fa3-4896-ae74-20a5a1b7769d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\EventMgr%2831화%29%28중요한이벤트지연처리%29">
+      <UniqueIdentifier>{6455f581-61f7-4886-ba6f-f4192b3866a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\08. Module%28자질구리한기능을 모아둔곳%29">
+      <UniqueIdentifier>{85ef0ff3-3678-456a-8f39-3434bd0d85d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\07 .Component\Collider">
+      <UniqueIdentifier>{36c54b9e-7ad4-4850-aeee-81546901c940}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\07 .Component\Animator%28애니관리자%29">
+      <UniqueIdentifier>{a2e1f844-bd2d-4b9e-ab6c-8eb86f7fa4f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\07 .Component\Animator%28애니관리자%29\Animation">
+      <UniqueIdentifier>{c61023e5-7511-411e-b53a-f6a8740fda59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\SenceMgr%28Sence메니저%29CSceneMgr%28현재씬지정하는곳%29">
+      <UniqueIdentifier>{4d735013-7cd1-446f-957c-ace3101c50b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\UI">
+      <UniqueIdentifier>{754e9cda-a5be-4b9b-aceb-63584e9517be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\07 .Component\RigidBody">
+      <UniqueIdentifier>{e9a096d7-bb6a-4c1b-b07c-6d353a100457}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\UIMgr%28ui매니저%29">
+      <UniqueIdentifier>{f498cace-38ca-4683-9180-e6b70fb593b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\01.Header%28헤더 및 중요파일들%29">
+      <UniqueIdentifier>{068a1e45-3eee-470e-a4ee-3d6eabf5cce0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\UI\BtnUI">
+      <UniqueIdentifier>{4ec2a2c6-dc68-48dd-9890-4a9ca2366d29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\UI\BtnUI\ChangeScene">
+      <UniqueIdentifier>{838f79ea-8b9f-47f0-8f3e-168ae928f4a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\UI\BtnUI\MenuBtn">
+      <UniqueIdentifier>{12bade8e-2c16-4ba9-b4a1-831e01b4379c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn">
+      <UniqueIdentifier>{ed2f4ea7-0868-4488-841a-0c51c50abaae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물">
+      <UniqueIdentifier>{03e18c84-295b-4d3f-81a2-0411dfcf0bd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\Tile1">
+      <UniqueIdentifier>{0b7b006b-27da-4ded-9829-a4dad78a4442}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\플레이어,별">
+      <UniqueIdentifier>{74426e5a-4083-4ec7-ba47-5d252fc456ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\Tile2">
+      <UniqueIdentifier>{908816f0-6423-4bee-af96-fd4d496bc970}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\Tile3">
+      <UniqueIdentifier>{91197fe4-ed35-4dc2-a962-67de6473070a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\Trap">
+      <UniqueIdentifier>{7c874e8b-1e72-48b2-b960-50eac182fd91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\플레이어,별\Star">
+      <UniqueIdentifier>{bf1bd80b-3985-4cd9-bc10-09679b3af835}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\실험맵객체">
+      <UniqueIdentifier>{0e39b64b-295f-45b9-8ff8-cf0b75315866}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\실험맵객체\Monster">
+      <UniqueIdentifier>{f63e964a-c7eb-4309-b902-60076f220af7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\실험맵객체\Missile">
+      <UniqueIdentifier>{77b8cac0-6a4a-4fc9-865c-892ecc982196}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\실험맵객체\Player">
+      <UniqueIdentifier>{df25ea77-e6a0-42d6-9566-0c2aadc26585}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\DisposableBlock">
+      <UniqueIdentifier>{5c4623f5-0922-4c83-b35e-2e731e431249}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\LeftBlock">
+      <UniqueIdentifier>{954aa170-974b-4f11-a5ef-7b103d21f0dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\MovingBlock">
+      <UniqueIdentifier>{a9f561a7-24e6-4a30-b779-81cea49964ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\RightBlock">
+      <UniqueIdentifier>{6c0af42f-1894-448b-9b33-e8bd1da8bb97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\장애물\UpBlock">
+      <UniqueIdentifier>{44ac6554-7fdb-4e18-91c4-91808df23832}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\플레이어,별\PlayerBall">
+      <UniqueIdentifier>{0671ed37-bee9-4073-b766-2fb7d63617d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\07 .Component\Gravity">
+      <UniqueIdentifier>{ee02c6a7-93c3-4287-9802-b5786e02cb04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\실험맵객체\Ground">
+      <UniqueIdentifier>{3963c26f-3f57-49eb-b204-b900935b5961}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29">
+      <UniqueIdentifier>{2e00fd68-4828-4cef-8f6f-b9d27c19d943}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage01">
+      <UniqueIdentifier>{ebbb6d86-a57c-4c6a-82cf-5ef90984a1be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage03">
+      <UniqueIdentifier>{801fac5e-3ead-4a39-9a9a-df0417fe5e9a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage04">
+      <UniqueIdentifier>{eeebfb81-495e-4981-b099-3d02d9e4d069}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage05">
+      <UniqueIdentifier>{eecb9e28-152b-401c-80c8-781ee9fe9335}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage06">
+      <UniqueIdentifier>{cf7cfebe-f488-46ca-b178-610ff0875592}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage07">
+      <UniqueIdentifier>{e2c56732-1237-4ec2-a144-c1d513294f92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage08">
+      <UniqueIdentifier>{3d052958-3db1-4e90-92c8-85e0fa7250e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage09">
+      <UniqueIdentifier>{7343baf4-e3a0-44db-ade5-1c3d28d23fae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage10">
+      <UniqueIdentifier>{c7807880-3001-44f5-8553-cda6fb27a251}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage11">
+      <UniqueIdentifier>{5cb5ad49-c0ef-496a-a35d-f15af1bd0cc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage12">
+      <UniqueIdentifier>{fc854c44-32a0-4c3a-a8fd-090d8877810d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage13">
+      <UniqueIdentifier>{7fdc6411-02fb-4a51-94ee-81507048de3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage14">
+      <UniqueIdentifier>{426228aa-9fd9-455b-9b25-cf45c2e90abc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage15">
+      <UniqueIdentifier>{670b9465-bff1-42e8-a5e5-b938b05ee75e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage16">
+      <UniqueIdentifier>{dee30c23-48f3-4cb1-8ab6-8179a14eb5af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage17">
+      <UniqueIdentifier>{0a816741-18db-4209-9130-b4517b98e1db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage18">
+      <UniqueIdentifier>{1a0873ba-c00c-48b4-8e70-ce2fa9aa8288}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage19">
+      <UniqueIdentifier>{8a59acd4-5a2e-4ad4-a732-fe2e609768e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage20">
+      <UniqueIdentifier>{0bfa3714-d4eb-4ea6-87dd-129919abf6ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage21">
+      <UniqueIdentifier>{03cc5a74-c848-4b09-bc15-0d7d0ca561cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28menu%29">
+      <UniqueIdentifier>{0dd7203a-27ad-4d96-8a14-2c538b27d67f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28Stage%29">
+      <UniqueIdentifier>{30eff16b-b225-4c18-a113-7a1a765df13d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage02">
+      <UniqueIdentifier>{31740b64-913e-4380-840f-822f02bf3dfa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28실험맵%29">
+      <UniqueIdentifier>{93ecb4b9-d14e-46a7-9ad0-a29a3189b89b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\07 .Component\Collider\장애물충돌체1%28플레이어착지구간 및 플레이어의 충돌체%29">
+      <UniqueIdentifier>{aa77c4d9-58d0-4bf6-b874-7731b503afcb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\03.Manager\SoundMgr">
+      <UniqueIdentifier>{3d50ae74-4570-44e8-86b6-fd194d441ceb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine\04. Object%28물체%29\충돌체모형물체">
+      <UniqueIdentifier>{5f3c4f70-fea2-4346-9b89-cdcc657b7432}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="targetver.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Client.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+    <ClInclude Include="CCore.h">
+      <Filter>Engine\02.Core%28중심,엔진같은것%29</Filter>
+    </ClInclude>
+    <ClInclude Include="define.h">
+      <Filter>Engine\01.Header%28헤더 및 중요파일들%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CKeyMgr.h">
+      <Filter>Engine\03.Manager\KeyMgr%28키입력담당니저%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CObject.h">
+      <Filter>Engine\04. Object%28물체%29</Filter>
+    </ClInclude>
+    <ClInclude Include="struct.h">
+      <Filter>Engine\01.Header%28헤더 및 중요파일들%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CTimeMgr.h">
+      <Filter>Engine\03.Manager\TimeMgr%28시간동기메니저%29</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Engine\01.Header%28헤더 및 중요파일들%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CSceneMgr.h">
+      <Filter>Engine\03.Manager\SenceMgr%28Sence메니저%29CSceneMgr%28현재씬지정하는곳%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Start.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28실험맵%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayer.h">
+      <Filter>Engine\04. Object%28물체%29\실험맵객체\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CMonster.h">
+      <Filter>Engine\04. Object%28물체%29\실험맵객체\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="CMissile.h">
+      <Filter>Engine\04. Object%28물체%29\실험맵객체\Missile</Filter>
+    </ClInclude>
+    <ClInclude Include="CRes.h">
+      <Filter>Engine\06. Resource</Filter>
+    </ClInclude>
+    <ClInclude Include="CSound.h">
+      <Filter>Engine\06. Resource\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="CTexture.h">
+      <Filter>Engine\06. Resource\Texture</Filter>
+    </ClInclude>
+    <ClInclude Include="CPathMgr.h">
+      <Filter>Engine\03.Manager\PathMgr%28경로메니저%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CResMgr.h">
+      <Filter>Engine\03.Manager\ResMgr%28플레이어텍스처관리니저%29</Filter>
+    </ClInclude>
+    <ClInclude Include="SelectGDI.h">
+      <Filter>Engine\08. Module%28자질구리한기능을 모아둔곳%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollisionMgr.h">
+      <Filter>Engine\03.Manager\CollisionMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CEventMgr.h">
+      <Filter>Engine\03.Manager\EventMgr%2831화%29%28중요한이벤트지연처리%29</Filter>
+    </ClInclude>
+    <ClInclude Include="func.h">
+      <Filter>Engine\01.Header%28헤더 및 중요파일들%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28Stage%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage01.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage01</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage02.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage02</Filter>
+    </ClInclude>
+    <ClInclude Include="CAnimator.h">
+      <Filter>Engine\07 .Component\Animator%28애니관리자%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CAnimation.h">
+      <Filter>Engine\07 .Component\Animator%28애니관리자%29\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="CUI.h">
+      <Filter>Engine\04. Object%28물체%29\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage03.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage03</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage04.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage04</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage05.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage05</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage06.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage06</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage07.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage07</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage08.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage08</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage09.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage09</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage10.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage10</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage11.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage11</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage12.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage12</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage13.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage13</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage14.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage14</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage15.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage15</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage16.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage16</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage17.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage17</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage18.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage18</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage19.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage19</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage20.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage20</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_Stage21.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage21</Filter>
+    </ClInclude>
+    <ClInclude Include="CRigidBody.h">
+      <Filter>Engine\07 .Component\RigidBody</Filter>
+    </ClInclude>
+    <ClInclude Include="CUIMgr.h">
+      <Filter>Engine\03.Manager\UIMgr%28ui매니저%29</Filter>
+    </ClInclude>
+    <ClInclude Include="ChangeScene0.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ChangeScene</Filter>
+    </ClInclude>
+    <ClInclude Include="CScene_menu.h">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28menu%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUIStart.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\MenuBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUIExit.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\MenuBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI21.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI20.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI19.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI18.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI17.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI16.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI15.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI14.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI13.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI12.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI11.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI10.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI9.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI8.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI7.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI6.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI5.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI4.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI3.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI2.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="CBtnUI1.h">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClInclude>
+    <ClInclude Include="Tile1.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\Tile1</Filter>
+    </ClInclude>
+    <ClInclude Include="Tile2.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\Tile2</Filter>
+    </ClInclude>
+    <ClInclude Include="Tile3.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\Tile3</Filter>
+    </ClInclude>
+    <ClInclude Include="Trap.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\Trap</Filter>
+    </ClInclude>
+    <ClInclude Include="UpBlock.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\UpBlock</Filter>
+    </ClInclude>
+    <ClInclude Include="RightBlock.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\RightBlock</Filter>
+    </ClInclude>
+    <ClInclude Include="MovingBlock.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\MovingBlock</Filter>
+    </ClInclude>
+    <ClInclude Include="LeftBlock.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\LeftBlock</Filter>
+    </ClInclude>
+    <ClInclude Include="DisposableBlock.h">
+      <Filter>Engine\04. Object%28물체%29\장애물\DisposableBlock</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerBall.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\PlayerBall</Filter>
+    </ClInclude>
+    <ClInclude Include="Star1.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="CSelectObj.h">
+      <Filter>Engine\08. Module%28자질구리한기능을 모아둔곳%29</Filter>
+    </ClInclude>
+    <ClInclude Include="CGravity.h">
+      <Filter>Engine\07 .Component\Gravity</Filter>
+    </ClInclude>
+    <ClInclude Include="CGround.h">
+      <Filter>Engine\04. Object%28물체%29\실험맵객체\Ground</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollider.h">
+      <Filter>Engine\07 .Component\Collider\장애물충돌체1%28플레이어착지구간 및 플레이어의 충돌체%29</Filter>
+    </ClInclude>
+    <ClInclude Include="Star2.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star3.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star4.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star5.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star6.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star7.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star8.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star9.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star10.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star11.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star12.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star13.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="Star14.h">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClInclude>
+    <ClInclude Include="CSoundMgr.h">
+      <Filter>Engine\03.Manager\SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollisionBox.h">
+      <Filter>Engine\04. Object%28물체%29\충돌체모형물체</Filter>
+    </ClInclude>
+    <ClInclude Include="resource1.h">
+      <Filter>Default</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CCore.cpp">
+      <Filter>Engine\02.Core%28중심,엔진같은것%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CKeyMgr.cpp">
+      <Filter>Engine\03.Manager\KeyMgr%28키입력담당니저%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CObject.cpp">
+      <Filter>Engine\04. Object%28물체%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CTimeMgr.cpp">
+      <Filter>Engine\03.Manager\TimeMgr%28시간동기메니저%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CSceneMgr.cpp">
+      <Filter>Engine\03.Manager\SenceMgr%28Sence메니저%29CSceneMgr%28현재씬지정하는곳%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Start.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28실험맵%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayer.cpp">
+      <Filter>Engine\04. Object%28물체%29\실험맵객체\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CMonster.cpp">
+      <Filter>Engine\04. Object%28물체%29\실험맵객체\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="CMissile.cpp">
+      <Filter>Engine\04. Object%28물체%29\실험맵객체\Missile</Filter>
+    </ClCompile>
+    <ClCompile Include="CRes.cpp">
+      <Filter>Engine\06. Resource</Filter>
+    </ClCompile>
+    <ClCompile Include="CSound.cpp">
+      <Filter>Engine\06. Resource\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="CTexture.cpp">
+      <Filter>Engine\06. Resource\Texture</Filter>
+    </ClCompile>
+    <ClCompile Include="CPathMgr.cpp">
+      <Filter>Engine\03.Manager\PathMgr%28경로메니저%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CResMgr.cpp">
+      <Filter>Engine\03.Manager\ResMgr%28플레이어텍스처관리니저%29</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Engine\01.Header%28헤더 및 중요파일들%29</Filter>
+    </ClCompile>
+    <ClCompile Include="SelectGDI.cpp">
+      <Filter>Engine\08. Module%28자질구리한기능을 모아둔곳%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollisionMgr.cpp">
+      <Filter>Engine\03.Manager\CollisionMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CEventMgr.cpp">
+      <Filter>Engine\03.Manager\EventMgr%2831화%29%28중요한이벤트지연처리%29</Filter>
+    </ClCompile>
+    <ClCompile Include="func.cpp">
+      <Filter>Engine\01.Header%28헤더 및 중요파일들%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28Stage%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage01.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage01</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage02.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage02</Filter>
+    </ClCompile>
+    <ClCompile Include="CAnimator.cpp">
+      <Filter>Engine\07 .Component\Animator%28애니관리자%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CAnimation.cpp">
+      <Filter>Engine\07 .Component\Animator%28애니관리자%29\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="CUI.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage03.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage03</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage04.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage04</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage05.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage05</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage06.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage06</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage07.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage07</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage08.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage08</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage09.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage09</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage10.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage10</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage11.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage11</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage12.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage12</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage13.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage13</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage14.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage14</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage15.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage15</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage16.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage16</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage17.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage17</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage18.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage18</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage19.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage19</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage20.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage20</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_Stage21.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage21</Filter>
+    </ClCompile>
+    <ClCompile Include="CRigidBody.cpp">
+      <Filter>Engine\07 .Component\RigidBody</Filter>
+    </ClCompile>
+    <ClCompile Include="CUIMgr.cpp">
+      <Filter>Engine\03.Manager\UIMgr%28ui매니저%29</Filter>
+    </ClCompile>
+    <ClCompile Include="ChangeScene0.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ChangeScene</Filter>
+    </ClCompile>
+    <ClCompile Include="CScene_menu.cpp">
+      <Filter>Engine\05. Scene%28map%29%28object를 관리해주는곳:장면이 생성되는곳이기도함%29\CScene_Stage%28menu%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUIStart.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\MenuBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUIExit.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\MenuBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI21.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI20.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI19.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI18.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI17.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI16.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI15.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI14.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI13.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI12.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI11.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI10.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI9.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI8.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI7.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI6.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI5.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI4.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI3.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI2.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="CBtnUI1.cpp">
+      <Filter>Engine\04. Object%28물체%29\UI\BtnUI\ToolBtn</Filter>
+    </ClCompile>
+    <ClCompile Include="Tile1.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\Tile1</Filter>
+    </ClCompile>
+    <ClCompile Include="Tile2.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\Tile2</Filter>
+    </ClCompile>
+    <ClCompile Include="Tile3.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\Tile3</Filter>
+    </ClCompile>
+    <ClCompile Include="Trap.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\Trap</Filter>
+    </ClCompile>
+    <ClCompile Include="UpBlock.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\UpBlock</Filter>
+    </ClCompile>
+    <ClCompile Include="RightBlock.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\RightBlock</Filter>
+    </ClCompile>
+    <ClCompile Include="MovingBlock.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\MovingBlock</Filter>
+    </ClCompile>
+    <ClCompile Include="LeftBlock.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\LeftBlock</Filter>
+    </ClCompile>
+    <ClCompile Include="DisposableBlock.cpp">
+      <Filter>Engine\04. Object%28물체%29\장애물\DisposableBlock</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayerBall.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\PlayerBall</Filter>
+    </ClCompile>
+    <ClCompile Include="Star1.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="CSelectObj.cpp">
+      <Filter>Engine\08. Module%28자질구리한기능을 모아둔곳%29</Filter>
+    </ClCompile>
+    <ClCompile Include="CGravity.cpp">
+      <Filter>Engine\07 .Component\Gravity</Filter>
+    </ClCompile>
+    <ClCompile Include="CGround.cpp">
+      <Filter>Engine\04. Object%28물체%29\실험맵객체\Ground</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollider.cpp">
+      <Filter>Engine\07 .Component\Collider\장애물충돌체1%28플레이어착지구간 및 플레이어의 충돌체%29</Filter>
+    </ClCompile>
+    <ClCompile Include="Star2.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star3.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star4.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star5.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star6.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star7.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star8.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star9.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star10.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star11.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star12.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star13.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="Star14.cpp">
+      <Filter>Engine\04. Object%28물체%29\플레이어,별\Star</Filter>
+    </ClCompile>
+    <ClCompile Include="CSoundMgr.cpp">
+      <Filter>Engine\03.Manager\SoundMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollisionBox.cpp">
+      <Filter>Engine\04. Object%28물체%29\충돌체모형물체</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc">
+      <Filter>Default\리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>Default\리소스 파일</Filter>
+    </Image>
+    <Image Include="Client.ico">
+      <Filter>Default\리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
